@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>여의도동 퀵서비스 | 24시 에이플러스 신속한 배송</title>
+  <link>https://yeouido.8222quick.com/</link>
+  <description>영등포구 여의도 금융·비즈니스 지구 24시 실시간 배차, 신속한 배송 원칙</description>
+  <language>ko-KR</language>
+  <pubDate>Tue, 24 Feb 2026 14:10:00 +0900</pubDate>
+  <lastBuildDate>Tue, 24 Feb 2026 14:10:00 +0900</lastBuildDate>
+  <atom:link href="https://yeouido.8222quick.com/rss.xml" rel="self" type="application/rss+xml" />
+
+  <item>
+    <title>여의도동 퀵서비스 금융가 및 증권가 비즈니스 신속한 배송 안내</title>
+    <link>https://yeouido.8222quick.com/index.html</link>
+    <description>여의도동 전지역 오토바이, 다마스, 라보 퀵서비스. 24시간 실시간 배차 및 기업 법인 결제 시스템 완비.</description>
+    <category>퀵서비스</category>
+    <pubDate>Tue, 24 Feb 2026 14:10:00 +0900</pubDate>
+    <guid>https://yeouido.8222quick.com/index.html</guid>
+  </item>
+
+  <item>
+    <title>여의도동 퀵서비스 요금조회 및 오토바이·다마스·라보 요금표</title>
+    <link>https://yeouido.8222quick.com/money.html</link>
+    <description>여의도동 퀵서비스 차종별 합리적인 요금 안내. 영등포구 전지역 통합 네트워크 기반 요금 조회 서비스.</description>
+    <category>요금안내</category>
+    <pubDate>Tue, 24 Feb 2026 14:10:00 +0900</pubDate>
+    <guid>https://yeouido.8222quick.com/money.html</guid>
+  </item>
+</channel>
+</rss>
